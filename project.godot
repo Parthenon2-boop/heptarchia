@@ -32,6 +32,7 @@ AudioManager="*res://scripts/AudioManager.gd"
 SaveManager="*res://scripts/SaveManager.gd"
 Net="*res://scripts/Net.gd"
 Erintes="*res://scripts/erintes.gd"
+Jatekido="*res://scripts/jatekido.gd"
 
 [display]
 
