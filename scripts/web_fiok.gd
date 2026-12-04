@@ -24,7 +24,7 @@ const TOKEN_FIGYELES_MP := 2.0
 
 ## Csak a hivatalos oldalon fut (és fejlesztéskor a saját gépen): a máshová másolt változat nem indul el.
 ## (A szerverfüggvény is csak ezeknek az oldalaknak adja ki a játékcsomagot – lásd heptarchia-web.)
-const ENGEDETT_OLDALAK := ["https://parthenon2-boop.github.io"]
+const ENGEDETT_OLDALAK := ["https://parthlauncher.hu", "https://www.parthlauncher.hu", "https://parthenon2-boop.github.io"]
 
 enum Allapot { VAR, OK, NINCS, HALOZAT, IDEGEN }
 
